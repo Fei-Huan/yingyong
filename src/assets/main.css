@@ -1,0 +1,10 @@
+/* src/assets/main.css */
+@import "tailwindcss";
+
+/* 在这里使用 @theme 指令配置自定义主题 (可选) */
+@theme {
+  /* 例如：自定义主色调 */
+  --color-primary: #3b82f6;
+  /* 自定义间距 */
+  --spacing-18: 4.5rem;
+}

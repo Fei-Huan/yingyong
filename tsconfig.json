@@ -1,0 +1,21 @@
+{
+  "files": [],
+  "references": [
+    {
+      "path": "./tsconfig.node.json"
+    },
+    {
+      "path": "./tsconfig.app.json"
+    }
+  ],
+
+    "compilerOptions": {
+    "baseUrl": ".",  // 必需：设置基准目录
+    "paths": {
+      "@/*": ["./src/*"]  // 告诉 TS：@/* 指向 src 目录下的文件
+    },
+    // 其他配置...
+    
+  }
+}
+
